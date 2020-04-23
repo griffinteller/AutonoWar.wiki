@@ -9,9 +9,10 @@ Class storing a 3D vector. Contains several utility methods.
 | y | `float` | Y component of the vector. |
 | z | `float` | Z component of the vector. |
 
+-----------
 ### Static Method Summary
 
-#### from_dict(vector_dict)
+### from_dict(vector_dict)
 Creates vector from dictionary of components.
 
 ##### Parameters
@@ -21,16 +22,16 @@ Creates vector from dictionary of components.
 ##### Returns
 `Vector3`: The new vector
 
+-------------
 ### Instance Method Summary
 
-#### magnitude()
+### magnitude()
 Calculates the magnitude of the vector.
 
 ##### Returns  
 `float`: the magnitude of the vector
 
-------------
-#### normalized()
+### normalized()
 Returns the vector scaled such that its magnitude is 1. Can be useful for calculating bearings or angles.
 
 ##### Returns

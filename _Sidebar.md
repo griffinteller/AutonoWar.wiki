@@ -6,7 +6,7 @@
   + [Vector3](https://github.com/griffinteller/AutonoWar/wiki/Vector3)
   + [Sensors](https://github.com/griffinteller/AutonoWar/wiki/Sensors)
     + [Altimeter](https://github.com/griffinteller/AutonoWar/wiki/Altimeter)
-    + GPS
-    + LiDAR
-    + Radar
-    + Gyroscope
+    + [GPS](https://github.com/griffinteller/AutonoWar/wiki/GPS)
+    + [LiDAR](https://github.com/griffinteller/AutonoWar/wiki/LiDAR)
+    + [Radar](https://github.com/griffinteller/AutonoWar/wiki/Radar)
+    + [Gyroscope](https://github.com/griffinteller/AutonoWar/wiki/Gyroscope)

@@ -2,6 +2,7 @@
 --------------------------
 Class storing a 3D vector. Contains several utility methods.
 
+------------
 ### Attributes  
 | Attribute | Type | Description |
 |-----------|------|-------------|

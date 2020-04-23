@@ -14,4 +14,4 @@ This will start the necessary threads to connect your file to the game instance.
 
     robot_connection.disconnect()
 
-to stop all threads except the main one. To learn about how to make your robot take its first steps (rolls), check out the Getting Started page.
+to stop all threads except the main one. To learn about how to make your robot take its first steps (rolls), check out the [Getting Started](https://github.com/griffinteller/AutonoWar/wiki/Getting-Started) page.

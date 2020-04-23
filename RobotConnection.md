@@ -28,7 +28,7 @@ Rotates the internal coordinate system of the robot 180 degrees around the forwa
 ##### Returns  
 `None`  
   
-### set_tire_steering(tire_name, torque)
+### set_tire_torque(tire_name, torque)
 Sets tire `tire_name`'s torque to `torque`, where `torque` is in N*m.
 
 ##### Parameters  

@@ -1,5 +1,3 @@
-Getting Started
-===============
 Basics
 ------
 
@@ -26,4 +24,4 @@ You can read more about this method on the `RobotConnection` page. Similarly, ti
     robot_connection.set_tire_steering("FrontLeft", 20)
     robot_connection.set_tire_steering("FrontRight", 20)
 
-Again, you can read more about this method and others on the `RobotConnection` page.
+Again, you can read more about this method and others on the [`RobotConnection`](https://github.com/griffinteller/AutonoWar/wiki) page.

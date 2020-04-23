@@ -16,4 +16,4 @@ Sensors
 | `GPS()` | Determines robot's current position. |
 | `Gyroscope` | Determines robot's orientation. |
 | `LiDAR()` | Determines robot's surroundings. This models the real life sensor that you can read more about elsewhere. |
-| `Radar` | Determines the *relative* location of other robots. |
+| `Radar()` | Determines the *relative* location of other robots. |

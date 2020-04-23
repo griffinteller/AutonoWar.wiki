@@ -3,7 +3,7 @@ Welcome to the AutonoWar wiki!
 Quick Start
 -----------
 
-To get up and running quickly, [install both AutonoWar and AW Connection](https://github.com/griffinteller/AutonoWar), start a game, and then create a python file starting with
+To get up and running quickly, [install both AutonoWar and AW Connection](https://github.com/griffinteller/AutonoWar#installation), start a game, and then create a python file starting with
     
     from awconnection import RobotConnection
     

@@ -4,7 +4,7 @@
   + [RobotConnection](https://github.com/griffinteller/AutonoWar/wiki/RobotConnection)
   + [RobotInfo](https://github.com/griffinteller/AutonoWar/wiki/RobotInfo)
   + [Vector3](https://github.com/griffinteller/AutonoWar/wiki/Vector3)
-  + Sensors
+  + [Sensors](https://github.com/griffinteller/AutonoWar/wiki/Sensors)
     + Altimeter
     + GPS
     + LiDAR

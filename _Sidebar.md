@@ -2,7 +2,7 @@
 + [Getting Started](https://github.com/griffinteller/AutonoWar/wiki/Getting-Started)
 + [Classes](https://github.com/griffinteller/AutonoWar/wiki/Classes)
   + [RobotConnection](https://github.com/griffinteller/AutonoWar/wiki/RobotConnection)
-  + RobotInfo
+  + [RobotInfo](https://github.com/griffinteller/AutonoWar/wiki/RobotInfo)
   + [Vector3](https://github.com/griffinteller/AutonoWar/wiki/Vector3)
   + Sensors
     + Altimeter

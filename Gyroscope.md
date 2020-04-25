@@ -9,3 +9,4 @@ Sensor determining the orientation of the robot. This class's three vector attri
 | forward | `Vector3`| The robot's normalized forward vector. |
 | up | `Vector3` | The robot's normalized upwards vector. |
 | right | `Vector3` | The robot's normalized rightwards vector. |
+| is_upside_down | `bool` | Whether or not the robot is physically upside down, independent of user coordinate flipping. |

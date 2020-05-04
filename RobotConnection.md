@@ -52,3 +52,16 @@ Sets the steering of tire `tire_name` to `bearing`.
 ##### Returns  
 `None`
 
+### lock_info()
+Freezes `info` updates until `unlock_info()` is called.
+
+##### Returns  
+`None`
+
+### unlock_info()
+Resynchronizes `info` with the game.
+
+##### Returns  
+`None`
+
+

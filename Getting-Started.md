@@ -1,7 +1,7 @@
 Basics
 ------
 
-To interact with your robot, create an [`RobotConnection`][1] instance:
+To interact with your robot, create a [`RobotConnection`][1] instance:
 
     from awconnection import RobotConnection
 

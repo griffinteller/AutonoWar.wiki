@@ -14,4 +14,3 @@ Class containing sensors and information about the robot. This class should neve
 | timestamp | `long` | UTC-milliseconds (epoch time) that the last sensor update occured. |
 | is_it | `bool` | Is the current robot it? Note: this will evaluate to false in singleplayer or non-tag multiplayer. |
 | gamemode | `str` | Current gamemode. Can be one of `"Singleplayer"`, `"Classic Tag"`, or `"Freeplay"`. I would reccomend putting these in an enumeration of some sort, since these are subject to change.
-| coordinates_are_reversed | `bool` | Has the user manually flipped the coordinates? |

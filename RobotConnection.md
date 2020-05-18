@@ -21,13 +21,7 @@ Ends connection to AutonoWar
 
 ##### Returns  
 `None`  
-  
-### flip_coordinates()  
-Rotates the internal coordinate system of the robot 180 degrees around the forward axis. This can be helpful if your robot flips over and you want to continue driving with old code. This reverses steering, torque, and lidar.
-
-##### Returns  
-`None`  
-  
+ 
 ### set_tire_torque(tire_name, torque)
 Sets tire `tire_name`'s torque to `torque`, where `torque` is in N*m.
 

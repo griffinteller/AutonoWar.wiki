@@ -1,6 +1,6 @@
 + [Home](https://github.com/griffinteller/AutonoWar/wiki)
-+ [Tutorials]
-  + [Installation]
++ [Tutorials](https://github.com/griffinteller/AutonoWar/wiki/Tutorials)
+  + [Installation](https://github.com/griffinteller/AutonoWar/wiki/Installation)
   + [Getting Started]
   + [Setting Torque]
   + [Setting Steering]

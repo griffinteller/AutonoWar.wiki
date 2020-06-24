@@ -16,10 +16,12 @@ You may find it helpful to do different kinds of steering in different situation
     """
     Which produces the following result:
    
+    -------->
     /------/
     |      |
     |      |
     |------|
+
     """
 
 You may also want to steer in place. Simply setting the torques on opposite sides to opposite values won't produce reliable results, but you can help it by creating a "cirle" of wheels:

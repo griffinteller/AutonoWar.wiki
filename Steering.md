@@ -21,3 +21,28 @@ You may find it helpful to do different kinds of steering in different situation
     |      |
     |------|
     """
+
+You may also want to steer in place. Simply setting the torques on opposite sides to opposite values won't produce reliable results, but you can help it by creating a "cirle" of wheels:
+
+    my_robot.set_tire_steering("FrontLeft", 20)
+    my_robot.set_tire_steering("FrontRight", -20)
+    my_robot.set_tire_steering("BackLeft", -20)
+    my_robot.set_tire_steering("BackRight", 20)
+
+    my_robot.set_tire_torque("FrontLeft", -500)
+    my_robot.set_tire_torque("FrontRight", -500)
+    my_robot.set_tire_torque("BackLeft", -500)
+    my_robot.set_tire_torque("BackRight", -500)
+
+
+    """
+    Which produces the following result:
+   
+    ------->
+    /------\
+    |      |
+    |      |
+    \------/
+    <--------
+
+    """

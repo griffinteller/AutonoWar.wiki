@@ -14,19 +14,17 @@ To install AutonoWar (the game), head to the release page and download the lates
 
 To install the python package, 
 + Make sure you have python >3.6 installed. If you don't have this installed or are confused on how to, there is a plethora of tutorials on youtube showing you how.
+  + [Mac installation](https://www.youtube.com/watch?v=0hGzGdRQeak)
+  + [Windows](https://www.youtube.com/watch?v=V_ACbv4329E)
 + Make sure you can run python from your shell or in an ide.
 
 Then run the following command in your shell:
-
-    pip install awconnection
-    
-Or if that doesn't work:
 
     pip3 install awconnection
     
 If you want to upgrade, run:
 
-    pip install --upgrade awconnection
+    pip3 install --upgrade awconnection
     
 Mac Installation/Security Issues
 --------------------------------

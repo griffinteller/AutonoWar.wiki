@@ -25,3 +25,7 @@ In general, x is right, y is up, and z is forward. Together, three values make s
 
 That would mean your robot is 200.3 meters to the left of the center of the map.
 
+Other Sensors
+-------------
+You can find all of the sensors on the `RobotInfo` page, and all of the details about each sensor on the corresponding page.
+

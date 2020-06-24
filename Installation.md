@@ -16,6 +16,7 @@ To install the python package,
 + Make sure you have python >3.6 installed. If you don't have this installed or are confused on how to, there is a plethora of tutorials on youtube showing you how.
   + [Mac installation](https://www.youtube.com/watch?v=0hGzGdRQeak)
   + [Windows](https://www.youtube.com/watch?v=V_ACbv4329E)
+    + Make sure to check the "Add to PATH" checkbox when prompted
 + Make sure you can run python from your shell or in an ide.
 
 Then run the following command in your shell:

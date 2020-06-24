@@ -6,6 +6,8 @@ Currently, AutonoWar is separated into two separate pieces of software:
 + The game itself, which can be found on the [release page][1] as a zip file
 + the python package allowing you to write code to control your robot.
 
+When a full release comes, this will all be bundled in one installation script, but for right now you guys have some set up to do.
+
 In the documentation, the game is referred to as "AutonoWar" and the python package as "awconnection."
 
 To install AutonoWar (the game), head to the release page and download the latest zip. Double click on the zip file, and run the .exe/.app inside. Windows users should have no problem installing; mac users might. If mac is giving you problems, head to the **mac security issues** section below.

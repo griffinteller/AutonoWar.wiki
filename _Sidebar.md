@@ -3,7 +3,7 @@
   + [Installation](https://github.com/griffinteller/AutonoWar/wiki/Installation)
   + [Connecting to the game](https://github.com/griffinteller/AutonoWar/wiki/Connecting-to-the-game)
   + [Setting Torque](https://github.com/griffinteller/AutonoWar/wiki/Setting-torque)
-  + [Setting Steering]
+  + [Setting Steering](https://github.com/griffinteller/AutonoWar/wiki/Steering)
   + [Sensors]
   + Getting Orientation with the Gyroscope
   + Determining Player Locations with the Radar

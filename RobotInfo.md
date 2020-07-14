@@ -15,3 +15,4 @@ Class containing sensors and information about the robot. This class should neve
 | is_it | `bool` | Is the current robot it? Note: this will evaluate to false in singleplayer or non-tag multiplayer. |
 | gamemode | `str` | Current gamemode. Can be one of `("Singleplayer", "Classic Tag", "Freeplay")`. I would recommend putting these in an enumeration of some sort, since these are subject to change.|
 | map | `str` | Current map. Can be one `("Highlands", "Desert")`. I would recommend putting these in an enumeration of some sort, since these are subject to change.
+| has_game_started | `bool` | Indicates whether a game is active. Returns false during the countdown to a game, and after it has finished. Returns true otherwise and in gamemodes without countdowns. |

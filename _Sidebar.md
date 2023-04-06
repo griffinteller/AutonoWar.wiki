@@ -5,8 +5,7 @@
   + [Setting Torque](https://github.com/griffinteller/AutonoWar/wiki/Setting-torque)
   + [Setting Steering](https://github.com/griffinteller/AutonoWar/wiki/Steering)
   + [Using Sensors](https://github.com/griffinteller/AutonoWar/wiki/Using-Sensors)
-+ Example Code
-+ [Classes](https://github.com/griffinteller/AutonoWar/wiki/Classes)
++ [Reference](https://github.com/griffinteller/AutonoWar/wiki/Classes)
   + [RobotConnection](https://github.com/griffinteller/AutonoWar/wiki/RobotConnection)
   + [RobotInfo](https://github.com/griffinteller/AutonoWar/wiki/RobotInfo)
   + [Vector3](https://github.com/griffinteller/AutonoWar/wiki/Vector3)
